@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Las Delicias de Ocaña</title>
+  <link rel="stylesheet" href="style.css">
+
+<body>
+
+<header>
+  <h1> Las Delicias de Ocaña</h1>
+  <p>La mejor cafetería del centro de Ocaña, Norte de Santander</p>
+</header>
+<main>
+
+  <section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>
+      Las Delicias de Ocaña es una cafetería familiar ubicada en el centro de Ocaña en el hermoso sector de San Franciso.
+      Ofrecemos bebidas calientes, dulces, empanadas y desayunos típicos para empezar
+      el día con energía. Atendemos con cariño a todos nuestros clientes desde hace varios años.
+    </p>
+
+    <div class="fotos">
+      <img src="https://www.huleymantel.com/uploads/s1/44/09/70/alba-54_4_1000x563.webp"
+           alt="Taza de café caliente">
+      <img src="https://ombligoparao.cl/wp-content/uploads/2023/05/Receta-de-Medialunas.jpg"
+           alt="Medialunas de la cafetería">
+      <img src="https://www.pascualprofesional.com/wp-content/uploads/2022/12/pexels-roman-odintsov-4552170-1.jpeg"
+           alt="Comida de una cafetería">
+    </div>
+
+    <aside>
+      <h3> Recomendaciones para clientes</h3>
+      <p>
+        Te recomendamos llegar temprano para disfrutar del desayuno completo
+        con café, jugo, huevos y pan por solo $8.000. Los sábados tenemos
+        chocolate con almojábanas recién horneadas. ¡No te las pierdas!
+        También puedes pedir tu pedido para llevar sin costo adicional.
+      </p>
+    </aside>
+  </section>
+
+  <section id="menu">
+    <h2>Nuestro Menú</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Categoría</th>
+          <th>Descripción corta</th>
+          <th>Precio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tinto</td>
+          <td>Bebida caliente</td>
+          <td>Café negro recién preparado</td>
+          <td>$2.000</td>
+        </tr>
+        <tr>
+          <td>Capuchino</td>
+          <td>Bebida caliente</td>
+          <td>Delicioso capuchino</td>
+          <td>$5.000</td>
+        </tr>
+        <tr>
+          <td>Empanadas</td>
+          <td>Pasabocas</td>
+          <td>Empanada frita rellena de carne, pollo y queso</td>
+          <td>$2.500</td>
+        </tr>
+        <tr>
+          <td>Desayuno completo</td>
+          <td>Desayuno</td>
+          <td>Huevos, jugo del día, pan y café</td>
+          <td>$8.000</td>
+        </tr>
+        <tr>
+          <td>Especiales de la casa</td>
+          <td>Panadería</td>
+          <td>Pan de bono recién horneado, medialunas</td>
+          <td>$2.000</td>
+        </tr>
+        <tr>
+          <td>Jugo natural</td>
+          <td>Bebida fría</td>
+          <td>Maracuyá, lulo o fresa con agua o leche</td>
+          <td>$4.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="horarios">
+    <h2>Horarios</h2>
+    <p> Lunes a Viernes: 6:30 AM – 7:00 PM</p>
+    <p> Sábados: 7:00 AM – 5:00 PM</p>
+    <p> Domingos: Cerrado</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li> Café y bebidas calientes</li>
+      <li> Panadería y pastelería</li>
+      <li> Pedidos para llevar</li>
+      <li> Wi-Fi gratis para clientes</li>
+      <li> Tortas para pedidos especiales</li>
+    </ul>
+  </section>
+
+  <section id="video">
+    <h2>Tips de repostería </h2>
+    <p>Mira este video sobre cómo preparar unas deliciosas medialunas:</p>
+    <iframe
+      src="https://www.youtube.com/embed/huQbGkUwtlU"
+      title="Cómo preparar deciliciosas medialunas"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p style="margin-bottom: 14px;">¿Tienes un pedido especial o quieres reservar una mesa? Escríbenos:</p>
+
+    <form>
+      <div>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"
+               placeholder="Tu nombre completo"
+               required minlength="3" maxlength="60">
+      </div>
+
+      <div>
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo"
+               placeholder="tucorreo@gmail.com"
+               required maxlength="100">
+      </div>
+
+      <div>
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" name="fecha" required>
+      </div>
+
+      <div>
+        <label for="hora">Hora:</label>
+        <input type="time" id="hora" name="hora" required min="06:30" max="19:00">
+      </div>
+
+      <div>
+        <label for="personas">Número de personas:</label>
+        <input type="number" id="personas" name="personas"
+               placeholder="Ej: 2"
+               required min="1" max="15">
+      </div>
+
+      <div>
+        <label for="mensaje">Mensaje:</label>
+       <textarea id="mensaje" name="mensaje"
+          placeholder="Escribe tu mensaje"></textarea>
+      </div>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section id="ubicacion">
+    <h2>Ubicación</h2>
+    <p> Calle 12 # 34-56, Centro, Ocaña, Norte de Santander</p>
+    <p> Teléfono: 315 123 4567</p>
+    <p>Correo: lasdeliciasdeocana@gmail.com</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Las Delicias de Ocaña &copy; 2026</p>
+  <p>Calle 12 # 34-56, Ocaña, Norte de Santander</p>
+</footer>
+
+</body>
+</html>
